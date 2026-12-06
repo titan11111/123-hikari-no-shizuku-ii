@@ -1,0 +1,13 @@
+#! wet=0.45
+# 1面「忘却の地下牢」 ニ短調・ゆっくり。オルガン、三角ベース、さびしい旋律、水のしずく、遠い鐘。
+# 進行(8小節×2): Dm Dm B♭ A | Gm Dm E♭ A
+bass pan=0: T84 @0 V62 Q8 O2 L2 [ DD D<A B-B- AA GG >DD <E-E- AA > ]2
+padA pan=-0.35: @4 V40 Q8 O4 L1 [ F F F E D F G E ]2
+padB pan=0.35: @4 V36 Q8 O3 L1 [ A A B- >C+ <B- A B- >C+< ]2
+lead pan=0.1: @2 V58 Q7 O5 L4
+  R4 A4 G8F8 E4 | D2. R4 | R8F8 B-4 A8G8 F4 | E2 C+4 R4 |
+  R4 B-4 A8G8 D4 | F2 R2 | G4 B-4 >E-4< D4 | C+1 |
+  >D4< A4 F4 A4 | >D2.< R4 | >D4 C4< B-4 F4 | E2. R4 |
+  D4 G4 B-4 >D4< | C+4 D4 A2 | B-4 G4 E-4 G4 | A1
+drip pan=0.6: @3 V40 Q2 O7 L16 [ R2 R4 C R8. | R1 | R4 C R8. R2 | R1 ]4
+bell pan=-0.2: @5 V60 O3 L1 [ D R R R <G> R R R ]2

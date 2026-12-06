@@ -1,0 +1,6 @@
+{
+    "name": "SlimeVania",
+    "rootNamespace": "SlimeVania",
+    "references": ["UnityEngine.UI", "Unity.InputSystem"],
+    "autoReferenced": true
+}

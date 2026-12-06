@@ -1,0 +1,7 @@
+{
+    "name": "SlimeVania.Editor",
+    "rootNamespace": "SlimeVania.EditorTools",
+    "references": ["SlimeVania", "UnityEngine.UI"],
+    "includePlatforms": ["Editor"],
+    "autoReferenced": true
+}

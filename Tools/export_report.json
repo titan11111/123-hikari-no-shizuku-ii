@@ -1,0 +1,264 @@
+{
+ "bgm": {
+  "title": {
+   "seconds": 17.778,
+   "peak": 0.123
+  },
+  "dungeon": {
+   "seconds": 26.667,
+   "peak": 0.208
+  },
+  "boss": {
+   "seconds": 7.273,
+   "peak": 0.277
+  }
+ },
+ "sfx": {
+  "B5_stomp": {
+   "seconds": 0.242,
+   "peak": 0.151
+  },
+  "scrape": {
+   "seconds": 0.156,
+   "peak": 0.04
+  },
+  "meteor": {
+   "seconds": 1.694,
+   "peak": 0.043
+  },
+  "jump": {
+   "seconds": 0.14,
+   "peak": 0.096
+  },
+  "land": {
+   "seconds": 0.138,
+   "peak": 0.132
+  },
+  "landS": {
+   "seconds": 0.118,
+   "peak": 0.056
+  },
+  "puni": {
+   "seconds": 0.119,
+   "peak": 0.05
+  },
+  "step": {
+   "seconds": 0.115,
+   "peak": 0.025
+  },
+  "absorb": {
+   "seconds": 0.267,
+   "peak": 0.091
+  },
+  "suck": {
+   "seconds": 0.204,
+   "peak": 0.01
+  },
+  "split": {
+   "seconds": 0.227,
+   "peak": 0.091
+  },
+  "merge": {
+   "seconds": 0.237,
+   "peak": 0.089
+  },
+  "seep": {
+   "seconds": 0.244,
+   "peak": 0.06
+  },
+  "pop": {
+   "seconds": 0.147,
+   "peak": 0.072
+  },
+  "float": {
+   "seconds": 1.351,
+   "peak": 0.028
+  },
+  "hurt": {
+   "seconds": 0.221,
+   "peak": 0.108
+  },
+  "hit": {
+   "seconds": 0.122,
+   "peak": 0.097
+  },
+  "hitBig": {
+   "seconds": 0.248,
+   "peak": 0.227
+  },
+  "kill": {
+   "seconds": 0.215,
+   "peak": 0.07
+  },
+  "pierce": {
+   "seconds": 1.288,
+   "peak": 0.033
+  },
+  "ball": {
+   "seconds": 0.123,
+   "peak": 0.036
+  },
+  "pachi": {
+   "seconds": 0.094,
+   "peak": 0.098
+  },
+  "pachiShot": {
+   "seconds": 0.129,
+   "peak": 0.114
+  },
+  "bazooka": {
+   "seconds": 1.41,
+   "peak": 0.287
+  },
+  "laserCharge": {
+   "seconds": 2.56,
+   "peak": 0.111
+  },
+  "laser": {
+   "seconds": 2.053,
+   "peak": 0.368
+  },
+  "fire": {
+   "seconds": 0.215,
+   "peak": 0.058
+  },
+  "freeze": {
+   "seconds": 1.692,
+   "peak": 0.104
+  },
+  "metal": {
+   "seconds": 1.614,
+   "peak": 0.073
+  },
+  "charm": {
+   "seconds": 1.68,
+   "peak": 0.069
+  },
+  "thunder": {
+   "seconds": 1.665,
+   "peak": 0.202
+  },
+  "tornado": {
+   "seconds": 1.461,
+   "peak": 0.016
+  },
+  "cast": {
+   "seconds": 1.155,
+   "peak": 0.035
+  },
+  "nomp": {
+   "seconds": 0.124,
+   "peak": 0.043
+  },
+  "coin": {
+   "seconds": 0.198,
+   "peak": 0.054
+  },
+  "drop": {
+   "seconds": 1.589,
+   "peak": 0.067
+  },
+  "heal": {
+   "seconds": 1.776,
+   "peak": 0.083
+  },
+  "chest": {
+   "seconds": 1.864,
+   "peak": 0.086
+  },
+  "laugh": {
+   "seconds": 1.559,
+   "peak": 0.018
+  },
+  "scythe": {
+   "seconds": 0.26,
+   "peak": 0.095
+  },
+  "howl": {
+   "seconds": 0.884,
+   "peak": 0.064
+  },
+  "door": {
+   "seconds": 0.664,
+   "peak": 0.072
+  },
+  "gate": {
+   "seconds": 0.534,
+   "peak": 0.032
+  },
+  "crumble": {
+   "seconds": 0.536,
+   "peak": 0.224
+  },
+  "check": {
+   "seconds": 1.77,
+   "peak": 0.08
+  },
+  "bell": {
+   "seconds": 4.468,
+   "peak": 0.166
+  },
+  "bossIn": {
+   "seconds": 1.598,
+   "peak": 0.16
+  },
+  "bossDie": {
+   "seconds": 1.945,
+   "peak": 0.21
+  },
+  "gain": {
+   "seconds": 1.954,
+   "peak": 0.108
+  },
+  "menu": {
+   "seconds": 0.133,
+   "peak": 0.039
+  },
+  "metalTick": {
+   "seconds": 0.564,
+   "peak": 0.034
+  },
+  "ok": {
+   "seconds": 0.209,
+   "peak": 0.055
+  },
+  "cancel": {
+   "seconds": 0.126,
+   "peak": 0.035
+  },
+  "tele": {
+   "seconds": 0.311,
+   "peak": 0.043
+  },
+  "shock": {
+   "seconds": 0.342,
+   "peak": 0.143
+  },
+  "shield": {
+   "seconds": 1.54,
+   "peak": 0.085
+  },
+  "clang": {
+   "seconds": 1.378,
+   "peak": 0.043
+  },
+  "squeak": {
+   "seconds": 0.118,
+   "peak": 0.029
+  },
+  "ghost": {
+   "seconds": 1.583,
+   "peak": 0.03
+  },
+  "BF_wing": {
+   "seconds": 0.102,
+   "peak": 0.005
+  },
+  "bat": {
+   "seconds": 0.114,
+   "peak": 0.014
+  }
+ },
+ "silent": [],
+ "pageErrors": []
+}
