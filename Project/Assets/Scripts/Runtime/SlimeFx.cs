@@ -314,7 +314,7 @@ namespace SlimeVania
             }
         }
 
-        public void Draw(Vector3 camera, Vector3 slime, Sprite pose, SlimeMotor motor)
+        public void Draw(Vector3 camera, Vector3 slime, Sprite pose, SlimeMotor motor, Vector3? slimeScale = null)
         {
             foreach (var (r, phase, alpha) in lamps)
             {
@@ -354,19 +354,29 @@ namespace SlimeVania
             mouthOpen += (wantOpen - mouthOpen) * .45f;
             bool showMouth = mouthOpen > .08f && !motor.InMachine && world.Host == null;
             mouth.enabled = mouthInner.enabled = showMouth;
+            // 口と舌は、スプライトに描き込まれた口(48x32の x23〜25 / 下から1〜3ドット)に合わせる。
+            // 顔の向きはスプライトの反転(motor.Dir)に従い、つぶれ・巨大化も体と同じ倍率で追う。
+            // 以前は「中心から前へ3.5・高さ6割」に置いていて、前側の目を黒丸でふさぎ、顔からはみ出していた。
+            var scale = slimeScale ?? Vector3.one;
+            float sx = scale.x, sy = scale.y;
+            int look = motor.Dir < 0 ? -1 : 1;
+            float faceX = slime.x + look * .5f * sx;
             if (showMouth)
             {
-                int face = world.TongueTime > 0 ? world.TongueDir : motor.Dir;
-                float mx = (float)(motor.X + motor.W / 2) + face * 3.5f, my = -(float)(motor.Y + motor.H * .6f);
-                mouth.transform.position = new Vector3(mx, my, 0);
-                mouth.transform.localScale = new Vector3(5 + 2 * mouthOpen, 1 + 5 * mouthOpen, 1);
-                mouthInner.transform.position = new Vector3(mx, my - 1.5f * mouthOpen, 0);
-                mouthInner.transform.localScale = new Vector3(3 + 1.5f * mouthOpen, 1 + 2 * mouthOpen, 1);
+                // 目(下端=足元から3)の下に収め、開くほど下と横へ広がる。
+                bool wide = mouthOpen > .5f;
+                float w = wide ? 5 : 3, h = wide ? 4 : 2;
+                mouth.transform.position = new Vector3(faceX, slime.y + (3 - h / 2) * sy, 0);
+                mouth.transform.localScale = new Vector3(w * sx, h * sy, 1);
+                float ih = Mathf.Max(1, h - 2);
+                mouthInner.transform.position = new Vector3(faceX, slime.y + (3 - h + 1 + ih / 2) * sy, 0);
+                mouthInner.transform.localScale = new Vector3(Mathf.Max(1, w - 2) * sx, ih * sy, 1);
             }
             if (length > 0)
             {
-                float x = (float)(motor.X + motor.W / 2) + world.TongueDir * 4, y = -(float)(motor.Y + motor.H * .6f);
+                // 舌は口の前の端から出る(口と同じ高さ)。
                 int dir = world.TongueDir;
+                float x = faceX + dir * .5f * sx, y = slime.y + 1.5f * sy;
                 tongue.transform.position = new Vector3(x + dir * length / 2, y, 0);
                 tongue.transform.localScale = new Vector3(length, 3, 1);
                 tongueTip.transform.position = new Vector3(x + dir * length, y, 0);

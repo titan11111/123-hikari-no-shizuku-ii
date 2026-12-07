@@ -656,7 +656,7 @@ namespace SlimeVania
             var shake = fx.Shake();
             worldCamera.transform.position += (Vector3)shake;
             lights?.Tick(Time.time);
-            fx.Draw(worldCamera.transform.position, slime.position, body.sprite, motor);
+            fx.Draw(worldCamera.transform.position, slime.position, body.sprite, motor, slime.localScale);
             magic.Draw(worldCamera.transform.position);
             hazards.Refresh();
             body.flipX = motor.Dir < 0;
